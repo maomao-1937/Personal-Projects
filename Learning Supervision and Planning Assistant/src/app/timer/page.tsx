@@ -5,6 +5,8 @@ import { TimerPanel } from "./timer-panel";
 import { SessionList, type SessionRow } from "./session-list";
 import type { Phase } from "./timer-store";
 
+export const dynamic = "force-dynamic";
+
 export default async function TimerPage() {
   const now = new Date();
 
