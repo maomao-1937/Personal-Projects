@@ -44,5 +44,8 @@
   "allowScripts": {
     "better-sqlite3@13.0.3": false,
     "unrs-resolver@1.12.2": true
+  },
+  "overrides": {
+    "cross-spawn": "7.1.0"
   }
 }
