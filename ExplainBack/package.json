@@ -16,10 +16,10 @@
     "@ai-sdk/openai-compatible": "^3.0.30",
     "ai": "^7.0.66",
     "better-sqlite3": "^13.0.3",
-    "next": "16.3.1",
+    "next": "16.4.6",
     "react": "19.2.8",
     "react-dom": "19.2.8",
-    "zod": "^4.4.3"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@playwright/test": "^1.62.1",
@@ -42,7 +42,10 @@
   },
   "packageManager": "npm@11.16.0",
   "allowScripts": {
-    "better-sqlite3@13.0.3": true,
+    "better-sqlite3@13.0.3": false,
     "unrs-resolver@1.12.2": true
+  },
+  "overrides": {
+    "cross-spawn": "7.1.0"
   }
 }
